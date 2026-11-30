@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/denso-toyota-tuning-software",
     "https://www.aesoftech.eu/denso-toyota-tuning-software"
   ],
-  "matched_variants_count": 36,
+  "matched_variants_count": 40,
   "brands": {
     "PEUGEOT": [
       "SH7058-SH7059"
@@ -41,6 +41,7 @@
     "ISUZU": [
       "SH7055",
       "SH7058",
+      "DENSO",
       "SH7058-SH72544"
     ],
     "LEXUS": [
@@ -79,9 +80,14 @@
       "SH7058"
     ],
     "CASE IH": [
+      "DENSO",
       "SH7059"
     ],
+    "HINO": [
+      "DENSO"
+    ],
     "KUBOTA": [
+      "DENSO",
       "SH7058"
     ],
     "MITSUBISHI FUSO": [
